@@ -1,8 +1,8 @@
 # One Pan, One Perfect Omelette
 
-[![bounty](https://make.fun/badge/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![rank](https://make.fun/badge/rank/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![reward](https://make.fun/badge/reward/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![bounty](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/lixiong8703/one-pan-omelette/rank.svg)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/lixiong8703/one-pan-omelette/reward.svg)](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
 
 One complete omelette recipe as plain text: exact amounts for the eggs, the
 fillings and the extras, step-by-step cooking with times and heat, two
